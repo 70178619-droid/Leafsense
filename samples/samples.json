@@ -1,0 +1,122 @@
+[
+ {
+  "file": "00-apple.jpg",
+  "plant": "Apple",
+  "disease": "Cedar Apple Rust",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "01-bell.jpg",
+  "plant": "Bell Pepper",
+  "disease": "Bacterial Spot",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "02-blueberry.jpg",
+  "plant": "Blueberry",
+  "disease": "Healthy",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "03-cherry.jpg",
+  "plant": "Cherry",
+  "disease": "Powdery Mildew",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "04-corn.jpg",
+  "plant": "Corn (Maize)",
+  "disease": "Common Rust",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "05-cotton.jpg",
+  "plant": "Cotton",
+  "disease": "Verticillium Wilt",
+  "source": "Cotton-AgML"
+ },
+ {
+  "file": "06-grape.jpg",
+  "plant": "Grape",
+  "disease": "Leaf Blight (Isariopsis)",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "07-mango.jpg",
+  "plant": "Mango",
+  "disease": "Bacterial Canker",
+  "source": "MangoLeafBD"
+ },
+ {
+  "file": "08-orange.jpg",
+  "plant": "Orange",
+  "disease": "Huanglongbing (Citrus Greening)",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "09-peach.jpg",
+  "plant": "Peach",
+  "disease": "Bacterial Spot",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "10-potato.jpg",
+  "plant": "Potato",
+  "disease": "Early Blight",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "11-raspberry.jpg",
+  "plant": "Raspberry",
+  "disease": "Healthy",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "12-rice.jpg",
+  "plant": "Rice",
+  "disease": "Leaf Scald",
+  "source": "Rice-AgML"
+ },
+ {
+  "file": "13-soybean.jpg",
+  "plant": "Soybean",
+  "disease": "Healthy",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "14-squash.jpg",
+  "plant": "Squash",
+  "disease": "Powdery Mildew",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "15-strawberry.jpg",
+  "plant": "Strawberry",
+  "disease": "Leaf Scorch",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "16-tomato.jpg",
+  "plant": "Tomato",
+  "disease": "Early Blight",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "17-wheat.jpg",
+  "plant": "Wheat",
+  "disease": "Stripe (Yellow) Rust",
+  "source": "YellowRust19"
+ },
+ {
+  "file": "18-tomato.jpg",
+  "plant": "Tomato",
+  "disease": "Healthy",
+  "source": "PlantVillage"
+ },
+ {
+  "file": "19-rice.jpg",
+  "plant": "Rice",
+  "disease": "Healthy",
+  "source": "Rice-AgML"
+ }
+]
