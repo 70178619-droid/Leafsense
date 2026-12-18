@@ -1,0 +1,775 @@
+{
+ "n_train": 20054,
+ "n_test": 5629,
+ "n_classes": 62,
+ "n_plants": 18,
+ "C_sweep": {
+  "0.01": 0.9628428927680798,
+  "0.03": 0.9685785536159601,
+  "0.1": 0.9705735660847881,
+  "0.3": 0.9695760598503741
+ },
+ "C": 0.1,
+ "train_seconds": 8.7,
+ "top1": 0.9740628886125422,
+ "top3": 0.998223485521407,
+ "macro_f1": 0.973717939634807,
+ "train_acc": 0.9990525580931485,
+ "plant_id_acc": 0.9994670456564221,
+ "known_plant_acc": 0.9744181915082608,
+ "per_plant": {
+  "Apple": {
+   "n": 355,
+   "classes": 4,
+   "acc": 0.9915492957746479,
+   "known_acc": 0.9943661971830986,
+   "plant_id": 0.9971830985915493
+  },
+  "Bell Pepper": {
+   "n": 200,
+   "classes": 2,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Blueberry": {
+   "n": 100,
+   "classes": 1,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Cherry": {
+   "n": 200,
+   "classes": 2,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Corn (Maize)": {
+   "n": 400,
+   "classes": 4,
+   "acc": 0.965,
+   "known_acc": 0.965,
+   "plant_id": 1.0
+  },
+  "Cotton": {
+   "n": 325,
+   "classes": 5,
+   "acc": 0.96,
+   "known_acc": 0.96,
+   "plant_id": 1.0
+  },
+  "Grape": {
+   "n": 384,
+   "classes": 4,
+   "acc": 0.9947916666666666,
+   "known_acc": 0.9947916666666666,
+   "plant_id": 1.0
+  },
+  "Mango": {
+   "n": 800,
+   "classes": 8,
+   "acc": 0.99875,
+   "known_acc": 0.99875,
+   "plant_id": 1.0
+  },
+  "Orange": {
+   "n": 100,
+   "classes": 1,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Peach": {
+   "n": 172,
+   "classes": 2,
+   "acc": 0.9883720930232558,
+   "known_acc": 0.9883720930232558,
+   "plant_id": 1.0
+  },
+  "Potato": {
+   "n": 230,
+   "classes": 3,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 0.9956521739130435
+  },
+  "Raspberry": {
+   "n": 74,
+   "classes": 1,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Rice": {
+   "n": 600,
+   "classes": 6,
+   "acc": 0.9116666666666666,
+   "known_acc": 0.9116666666666666,
+   "plant_id": 1.0
+  },
+  "Soybean": {
+   "n": 100,
+   "classes": 1,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Squash": {
+   "n": 100,
+   "classes": 1,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Strawberry": {
+   "n": 191,
+   "classes": 2,
+   "acc": 1.0,
+   "known_acc": 1.0,
+   "plant_id": 1.0
+  },
+  "Tomato": {
+   "n": 974,
+   "classes": 10,
+   "acc": 0.9568788501026694,
+   "known_acc": 0.9579055441478439,
+   "plant_id": 0.9989733059548255
+  },
+  "Wheat": {
+   "n": 324,
+   "classes": 5,
+   "acc": 0.9506172839506173,
+   "known_acc": 0.9506172839506173,
+   "plant_id": 1.0
+  }
+ },
+ "per_source": {
+  "Cotton-AgML": {
+   "n": 325,
+   "acc": 0.96
+  },
+  "Ethiopia": {
+   "n": 41,
+   "acc": 0.975609756097561
+  },
+  "IARI": {
+   "n": 160,
+   "acc": 0.9375
+  },
+  "MangoLeafBD": {
+   "n": 800,
+   "acc": 0.99875
+  },
+  "PlantVillage": {
+   "n": 3580,
+   "acc": 0.9824022346368715
+  },
+  "Rice-AgML": {
+   "n": 600,
+   "acc": 0.9116666666666666
+  },
+  "YellowRust19": {
+   "n": 123,
+   "acc": 0.959349593495935
+  }
+ },
+ "per_class": [
+  {
+   "plant": "Apple",
+   "disease": "Apple Scab",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.98989898989899,
+   "recall": 0.98,
+   "f1": 0.9849246231155779
+  },
+  {
+   "plant": "Apple",
+   "disease": "Black Rot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9900990099009901,
+   "recall": 1.0,
+   "f1": 0.9950248756218906
+  },
+  {
+   "plant": "Apple",
+   "disease": "Cedar Apple Rust",
+   "n_train": 220,
+   "n_test": 55,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Apple",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 0.99,
+   "f1": 0.9949748743718593
+  },
+  {
+   "plant": "Bell Pepper",
+   "disease": "Bacterial Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Bell Pepper",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Blueberry",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Cherry",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Cherry",
+   "disease": "Powdery Mildew",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Corn (Maize)",
+   "disease": "Cercospora / Gray Leaf Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.8981481481481481,
+   "recall": 0.97,
+   "f1": 0.9326923076923077
+  },
+  {
+   "plant": "Corn (Maize)",
+   "disease": "Common Rust",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Corn (Maize)",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Corn (Maize)",
+   "disease": "Northern Leaf Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.967391304347826,
+   "recall": 0.89,
+   "f1": 0.9270833333333334
+  },
+  {
+   "plant": "Cotton",
+   "disease": "Alternaria Leaf Spot",
+   "n_train": 127,
+   "n_test": 46,
+   "precision": 0.9302325581395349,
+   "recall": 0.8695652173913043,
+   "f1": 0.898876404494382
+  },
+  {
+   "plant": "Cotton",
+   "disease": "Bacterial Blight",
+   "n_train": 168,
+   "n_test": 50,
+   "precision": 0.9791666666666666,
+   "recall": 0.94,
+   "f1": 0.9591836734693877
+  },
+  {
+   "plant": "Cotton",
+   "disease": "Fusarium Wilt",
+   "n_train": 257,
+   "n_test": 80,
+   "precision": 0.9873417721518988,
+   "recall": 0.975,
+   "f1": 0.9811320754716981
+  },
+  {
+   "plant": "Cotton",
+   "disease": "Healthy",
+   "n_train": 256,
+   "n_test": 77,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Cotton",
+   "disease": "Verticillium Wilt",
+   "n_train": 240,
+   "n_test": 72,
+   "precision": 0.8974358974358975,
+   "recall": 0.9722222222222222,
+   "f1": 0.9333333333333333
+  },
+  {
+   "plant": "Grape",
+   "disease": "Black Rot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.99,
+   "recall": 0.99,
+   "f1": 0.99
+  },
+  {
+   "plant": "Grape",
+   "disease": "Esca (Black Measles)",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.99,
+   "recall": 0.99,
+   "f1": 0.99
+  },
+  {
+   "plant": "Grape",
+   "disease": "Healthy",
+   "n_train": 339,
+   "n_test": 84,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Grape",
+   "disease": "Leaf Blight (Isariopsis)",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Anthracnose",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Bacterial Canker",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Cutting Weevil",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Die Back",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Gall Midge",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Mango",
+   "disease": "Powdery Mildew",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 0.99,
+   "f1": 0.9949748743718593
+  },
+  {
+   "plant": "Mango",
+   "disease": "Sooty Mould",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9900990099009901,
+   "recall": 1.0,
+   "f1": 0.9950248756218906
+  },
+  {
+   "plant": "Orange",
+   "disease": "Huanglongbing (Citrus Greening)",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Peach",
+   "disease": "Bacterial Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9801980198019802,
+   "recall": 0.99,
+   "f1": 0.9850746268656716
+  },
+  {
+   "plant": "Peach",
+   "disease": "Healthy",
+   "n_train": 288,
+   "n_test": 72,
+   "precision": 0.9861111111111112,
+   "recall": 0.9861111111111112,
+   "f1": 0.9861111111111112
+  },
+  {
+   "plant": "Potato",
+   "disease": "Early Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Potato",
+   "disease": "Healthy",
+   "n_train": 122,
+   "n_test": 30,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Potato",
+   "disease": "Late Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9900990099009901,
+   "recall": 1.0,
+   "f1": 0.9950248756218906
+  },
+  {
+   "plant": "Raspberry",
+   "disease": "Healthy",
+   "n_train": 297,
+   "n_test": 74,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Rice",
+   "disease": "Bacterial Leaf Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.8703703703703703,
+   "recall": 0.94,
+   "f1": 0.9038461538461539
+  },
+  {
+   "plant": "Rice",
+   "disease": "Brown Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9230769230769231,
+   "recall": 0.84,
+   "f1": 0.8795811518324608
+  },
+  {
+   "plant": "Rice",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9514563106796117,
+   "recall": 0.98,
+   "f1": 0.9655172413793104
+  },
+  {
+   "plant": "Rice",
+   "disease": "Leaf Blast",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.86,
+   "recall": 0.86,
+   "f1": 0.86
+  },
+  {
+   "plant": "Rice",
+   "disease": "Leaf Scald",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9166666666666666,
+   "recall": 0.88,
+   "f1": 0.8979591836734694
+  },
+  {
+   "plant": "Rice",
+   "disease": "Sheath Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9509803921568627,
+   "recall": 0.97,
+   "f1": 0.9603960396039604
+  },
+  {
+   "plant": "Soybean",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Squash",
+   "disease": "Powdery Mildew",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Strawberry",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 91,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Strawberry",
+   "disease": "Leaf Scorch",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Bacterial Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9238095238095239,
+   "recall": 0.97,
+   "f1": 0.9463414634146341
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Early Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.8773584905660378,
+   "recall": 0.93,
+   "f1": 0.9029126213592233
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9897959183673469,
+   "recall": 0.97,
+   "f1": 0.9797979797979798
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Late Blight",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9583333333333334,
+   "recall": 0.92,
+   "f1": 0.9387755102040817
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Leaf Mold",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9896907216494846,
+   "recall": 0.96,
+   "f1": 0.9746192893401016
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Mosaic Virus",
+   "n_train": 299,
+   "n_test": 74,
+   "precision": 0.9733333333333334,
+   "recall": 0.9864864864864865,
+   "f1": 0.9798657718120806
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Septoria Leaf Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9603960396039604,
+   "recall": 0.97,
+   "f1": 0.9651741293532339
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Spider Mites",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9607843137254902,
+   "recall": 0.98,
+   "f1": 0.9702970297029703
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Target Spot",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9583333333333334,
+   "recall": 0.92,
+   "f1": 0.9387755102040817
+  },
+  {
+   "plant": "Tomato",
+   "disease": "Yellow Leaf Curl Virus",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 1.0,
+   "recall": 0.97,
+   "f1": 0.9847715736040609
+  },
+  {
+   "plant": "Wheat",
+   "disease": "Healthy",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9038461538461539,
+   "recall": 0.94,
+   "f1": 0.9215686274509803
+  },
+  {
+   "plant": "Wheat",
+   "disease": "Leaf (Brown) Rust",
+   "n_train": 313,
+   "n_test": 55,
+   "precision": 0.9818181818181818,
+   "recall": 0.9818181818181818,
+   "f1": 0.9818181818181818
+  },
+  {
+   "plant": "Wheat",
+   "disease": "Nitrogen Deficiency",
+   "n_train": 255,
+   "n_test": 45,
+   "precision": 0.9743589743589743,
+   "recall": 0.8444444444444444,
+   "f1": 0.9047619047619048
+  },
+  {
+   "plant": "Wheat",
+   "disease": "Septoria Leaf Blotch",
+   "n_train": 73,
+   "n_test": 24,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  {
+   "plant": "Wheat",
+   "disease": "Stripe (Yellow) Rust",
+   "n_train": 350,
+   "n_test": 100,
+   "precision": 0.9607843137254902,
+   "recall": 0.98,
+   "f1": 0.9702970297029703
+  }
+ ],
+ "baseline_knn5": 0.9470598685379286,
+ "baseline_cls_only": 0.9683780422810446,
+ "learning_curve": {
+  "25": 0.8836383016521585,
+  "50": 0.9125954876532244,
+  "100": 0.9298276780955764,
+  "200": 0.9493693373600994,
+  "350": 0.9738852371646829
+ },
+ "ood_threshold": 0.6382947564125061,
+ "ood_sim_test_pct": {
+  "1": 0.6382947564125061,
+  "5": 0.7512860298156738,
+  "50": 0.8905078172683716
+ },
+ "conf_bins": [
+  {
+   "range": "0.0-0.5",
+   "share": 0.010659086871558003,
+   "acc": 0.5833333333333334
+  },
+  {
+   "range": "0.5-0.7",
+   "share": 0.03677384970687511,
+   "acc": 0.6956521739130435
+  },
+  {
+   "range": "0.7-0.9",
+   "share": 0.07017232190442352,
+   "acc": 0.9012658227848102
+  },
+  {
+   "range": "0.9-1.0",
+   "share": 0.8823947415171434,
+   "acc": 0.9961747533722569
+  }
+ ]
+}
