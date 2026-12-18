@@ -2,7 +2,7 @@
 
 LeafSense identifies **62 plant conditions across 18 crops, fruits and vegetables** from a single leaf photo. A pre-trained vision model (Meta AI's DINOv2-small) runs entirely in the browser through ONNX Runtime Web, so photos never leave the device and no server or API key is needed.
 
-**Live demo:**(https://70178619-droid.github.io/Leafsense/) (see *Deploy* below).
+**Live demo:**(https://70178619-droid.github.io/Leafsense/) 
 
 | Metric (held-out test set, 5,629 images) | Result |
 | --- | --- |
